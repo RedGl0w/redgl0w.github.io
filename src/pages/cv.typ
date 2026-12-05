@@ -72,7 +72,9 @@
     #external("https://people.irisa.fr/Martin.Quinson/Teaching/Projet-M1/26-Simon-Rokicki.pdf")[Subject:] improving in-Order performances through speculation with HW/SW codesign\
     Supervisor: #external("https://people.irisa.fr/Simon.Rokicki/")[Simon Rokicki]
 
-    Abstract: we want to add on a small in-Order CPU branch, value and memory-dependency prediction/speculation. However, we want to be able to control it thanks to a modified ISA, in order to improve the physical complexity/costs, while trying to keep or improve good performances. In a first time, we did focus on branch prediction, and especially specifying different branch predictors for different branching.
+    Abstract: contrarly to how the subject is named, we mainly focused on new ideas in branch prediction, based on hardware/software codesign. Instead of specifying the direction in binary or letting the hardware have one predictor to get the result, we added in the binary a hint for a branch to specify predictor used and other information (TAGE). The prediction speed has become one of the main difficulties nowadays in branch prediction (with the requirement of multiple prediction within a cycle with $mu$-op). The main idea was to use a few more cycles in OoO's frontend (of fetching hints) to have faster (and as good if possible) prediction.
+
+    Check #link("static/2026-2027-pacap/slides.pdf")[slides (after 2 month of project)]
   ]
 
   #entry(

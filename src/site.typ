@@ -51,3 +51,4 @@
 #asset("static/2025-madmax/slides.pdf", read("/static/2025-madmax/slides.pdf", encoding: none))
 #asset("static/2026-taran/paper.pdf", read("/static/2026-taran/paper.pdf", encoding: none))
 #asset("static/2026-taran/slides.pdf", read("/static/2026-taran/slides.pdf", encoding: none))
+#asset("static/2026-2027-pacap/slides.pdf", read("/static/2026-2027-pacap/slides.pdf", encoding: none))
